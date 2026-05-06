@@ -1,0 +1,14 @@
+{
+  "name": "slack-bot",
+  "version": "1.0.0",
+  "description": "A Slack bot with AIMemoryAPI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "aimemoryapi": "^1.0.0",
+    "@slack/bolt": "^3.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
